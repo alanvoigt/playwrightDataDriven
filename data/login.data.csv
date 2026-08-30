@@ -1,0 +1,4 @@
+caso,usuario,senha,mensagemEsperada
+credenciais validas,tomsmith,SuperSecretPassword!,You logged into a secure area!
+usuario invalido,usuarioErrado,SuperSecretPassword!,Your username is invalid!
+senha invalida,tomsmith,senhaErrada,Your password is invalid!

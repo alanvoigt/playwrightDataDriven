@@ -1,0 +1,20 @@
+[
+  {
+    "caso": "credenciais validas",
+    "usuario": "tomsmith",
+    "senha": "SuperSecretPassword!",
+    "mensagemEsperada": "You logged into a secure area!"
+  },
+  {
+    "caso": "usuario invalido",
+    "usuario": "usuarioErrado",
+    "senha": "SuperSecretPassword!",
+    "mensagemEsperada": "Your username is invalid!"
+  },
+  {
+    "caso": "senha invalida",
+    "usuario": "tomsmith",
+    "senha": "senhaErrada",
+    "mensagemEsperada": "Your password is invalid!"
+  }
+]

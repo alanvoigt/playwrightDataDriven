@@ -1,0 +1,5 @@
+[
+  { "caso": "primeiro post", "postId": 1, "statusEsperado": 200 },
+  { "caso": "ultimo post valido", "postId": 100, "statusEsperado": 200 },
+  { "caso": "post inexistente", "postId": 101, "statusEsperado": 404 }
+]
